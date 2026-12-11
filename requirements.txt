@@ -1,4 +1,6 @@
-Flask>=3.0,<4
-PyMuPDF>=1.24,<2
-requests>=2.31,<3
-gunicorn>=22,<24
+
+Flask
+PyMuPDF
+pytesseract
+Pillow
+gunicorn
