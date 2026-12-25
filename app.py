@@ -5,7 +5,6 @@ import os
 app = Flask(__name__)
 
 DETECTOR_URL = "https://amritrajbhagat31-plant-disease-detector.static.hf.space/index.html"
-
 PAGE = """
 <!DOCTYPE html>
 <html lang="en">
